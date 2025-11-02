@@ -1,0 +1,4 @@
+{
+  "docs": "Executive Summary: Modernization to Java 17 / Spring Boot 3.3 with phased approach... (sample). Jira: EPIC-1 Platform Upgrade, EPIC-2 Security Modernization, EPIC-3 Persistence, EPIC-4 Frontend Separation. Each story includes acceptance criteria and rollback."
+}
+

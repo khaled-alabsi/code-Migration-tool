@@ -1,0 +1,82 @@
+# Technology Stack Specification (Sample)
+
+current_stack:
+  backend:
+    language: "Java"
+    version: "11"
+    framework: "Spring Boot"
+    spring_boot_version: "2.7.x"
+  web:
+    template_engine: "Thymeleaf"
+    embedded_frontend: "React.js"
+  database:
+    primary: "PostgreSQL 14"
+    orm: "Hibernate/JPA"
+    migration_tool: "Flyway"
+  authentication:
+    method: "Spring Security"
+    token_type: "JWT"
+  build_tool: "Maven"
+  deployment:
+    artifact: "JAR"
+    server: "Embedded Tomcat"
+
+target_stack:
+  backend:
+    language: "Java"
+    version: "17+"
+    framework: "Spring Boot"
+    spring_boot_version: "3.3.x"
+  web:
+    api_style: "REST (JSON)"
+    documentation: "OpenAPI 3.0 (springdoc)"
+  frontend:
+    separation: true
+    framework: "React.js"
+    hosting: "CDN/Separate server"
+  database:
+    primary: "PostgreSQL 15"
+    orm: "Hibernate 6.x (Jakarta)"
+    migration_tool: "Flyway or Liquibase"
+  authentication:
+    method: "Spring Security 6"
+    token_type: "JWT"
+  build_tool: "Maven or Gradle"
+  deployment:
+    artifact: "JAR"
+    server: "Embedded Tomcat"
+
+migration_strategy:
+  approach: "Incremental"
+  phases:
+    - name: "Platform Upgrade"
+      description: "Upgrade Java and Spring Boot"
+      order: 1
+    - name: "Security Modernization"
+      description: "Spring Security 6, SecurityFilterChain"
+      order: 2
+    - name: "Frontend Separation (optional)"
+      description: "Extract React and configure CORS"
+      order: 3
+    - name: "Persistence Modernization"
+      description: "Jakarta migration, Hibernate 6.x"
+      order: 4
+
+equivalents:
+  spring_boot_2_to_3:
+    "WebSecurityConfigurerAdapter": "SecurityFilterChain (@Bean)"
+    "javax.validation": "jakarta.validation"
+    "javax.persistence": "jakarta.persistence"
+    "springfox (Swagger 2)": "springdoc-openapi"
+
+challenges:
+  - name: "Jakarta Namespace Migration"
+    description: "Update javax.* to jakarta.*"
+    complexity: "medium"
+  - name: "Security 6 Changes"
+    description: "Replace adapter with filter chain"
+    complexity: "medium"
+  - name: "JDK Upgrade Compatibility"
+    description: "Ensure plugins/libs support Java 17+"
+    complexity: "medium"
+

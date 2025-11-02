@@ -1,0 +1,4 @@
+{
+  "plan": "Phase 1: Platform Upgrade (Java 17, Boot 3.3). Phase 2: Security Modernization (SecurityFilterChain, JWT policies). Phase 3: Persistence Modernization (Jakarta, Hibernate 6). Phase 4 (Optional): Frontend Separation (CORS, CDN). Include acceptance criteria and rollback for each phase."
+}
+

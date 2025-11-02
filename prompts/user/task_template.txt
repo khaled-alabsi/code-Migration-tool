@@ -1,0 +1,25 @@
+Analyze the following Java/Spring Boot application for modernization or migration to the configured target (default: Spring Boot modernization):
+
+Repository Details:
+- Path: {repo_path}
+- Current Framework: Java {java_version} + Spring Boot {spring_version}
+- Frontend: {frontend}
+- Template Engine: {template_engine}
+- Target Stack: {target_stack}
+
+Current Architecture:
+- Monolithic Spring Boot application
+- Serves REST APIs{maybe_frontend}
+- Single deployment artifact (JAR/WAR)
+
+Migration Goals:
+{migration_goals}
+
+Specific Areas of Concern:
+{areas_of_concern}
+
+Constraints:
+{constraints}
+
+Please follow the skills guidance. Do not generate application code — focus on plans, tasks, risks, and documentation.
+

@@ -1,0 +1,4 @@
+{
+  "analysis": "Executive Summary: 40k LOC, 32 endpoints, 18 entities, score 5/10. Risks: jakarta migration scope, Security adapter removal, library compatibility. Recommendations: upgrade Java and Spring Boot first, migrate security config, then persistence, separate frontend optionally."
+}
+

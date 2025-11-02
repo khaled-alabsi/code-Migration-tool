@@ -1,0 +1,16 @@
+# Azure AI Agents Configuration
+
+azure:
+  # Endpoint for your Azure AI Foundry Project
+  endpoint: "${AZURE_AI_PROJECT_ENDPOINT}"
+
+  # Deployed model name within the project
+  model: "${AZURE_AI_MODEL}"
+
+  # Default LLM parameters
+  default_temperature: 0.5
+  default_max_tokens: 2000
+
+  # Timeout in seconds
+  request_timeout: 60
+
